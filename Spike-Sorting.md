@@ -1,0 +1,1 @@
+Instructions on how to set up and different spike sorting software lives here
