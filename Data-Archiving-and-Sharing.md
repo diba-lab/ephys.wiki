@@ -11,5 +11,5 @@ CPU/recording time synchornization info: (e.g. sync_messages.txt and structure.o
 .nrs files for neuroscope  
 .eeg files if data has been downsampled for sleep scoring or lfp analyses  
 
-**Clustering Data**:
+**Clustering Data**:  
 .clu, etc. files with cluster info depending on which spike-sorting program we settle on!
