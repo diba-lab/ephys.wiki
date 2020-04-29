@@ -1,1 +1,15 @@
-Instructions on how to set up and different spike sorting software lives here
+# Spyking Circus
+## Installation
+* ### Using Conda
+    `wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh `<br/>
+`bash Miniconda-latest-Linux-x86_64.sh `<br/>
+`conda create -n circus python=3.6` <br/>
+`conda activate circus `<br/>
+ `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
+
+## Exporting data for Phy
+`spyking-circus path/mydata.extension -m converting -c N` <br/>
+
+## Most likely parameters to be used
+`radius = 140` (in .prb file) <br/>
+`cut_off = 300, auto` (in .params file)
