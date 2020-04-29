@@ -45,7 +45,7 @@ We use rclone to enable command-line transfers from your personal google drive t
   
 4) You can use linux style commands to copy a folder from your personal drive to the team drive in the following manner (not that the -P is important to display real-time progress on your transfer):
   ``>> rclone copy (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder -P``  
-  e.g., I typed the following to transfer my recording from Rat615 on 2/14/2020:  
+  e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
   ``>> rclone copy umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
   
 5) You can also do the same thing to transfer from your local computer, e.g.:  
