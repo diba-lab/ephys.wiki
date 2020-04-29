@@ -17,4 +17,4 @@
 
 ## Issues
 * `Step "clustering" failed for reason Command '['mpiexec', '-np', '8', 'spyking-circus-subtask', 'clustering',... `<br/>
-This happens when multiple shanks are being spikesorted together by putting in different spikegroups. A workaround is to group all the shanks into one spikegroup.
+If you saw this error when all shanks were in different spikegroups then group all the shanks into one spikegroup.
