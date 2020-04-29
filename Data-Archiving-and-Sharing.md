@@ -6,6 +6,7 @@ List of data we want on team drive here:
 .xml recording files from open-ephys of Neuralynx  
 .npy files for any events and timestamps
 CPU/recording time synchornization info: (e.g. sync_messages.txt and structure.oebin found in the "recordingn" folders for OpenEphys recordings).  
+Any video tracking files from OptiTrack (.tak, .csv, etc.)
   
 **Processed Data**:  
 .nrs files for neuroscope  
