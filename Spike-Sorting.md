@@ -13,3 +13,8 @@
 ## Most likely parameters to be used
 `radius = 140` (in .prb file) <br/>
 `cut_off = 300, auto` (in .params file)
+
+
+## Issues
+* `Step "clustering" failed for reason Command '['mpiexec', '-np', '8', 'spyking-circus-subtask', 'clustering',... `<br/>
+This happens when multiple shanks are being spikesorted together by putting in different spikegroups. A workaround is to group all the shanks into one spikegroup.
