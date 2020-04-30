@@ -14,7 +14,7 @@ Add the following lines to `~/.phy/phy_config.py`:
 ```python
 c = get_config()
 c.Plugins.dirs = [r'path/to/your/plugins/folder']
-c.TemplateGUI.plugins= ['MyPlugin']
+c.TemplateGUI.plugins= ['MyPlugin1','MyPlugin2','MyPlugin3'] #names of python classes that defines different plugins 
 
 ```
 ## Below are few examples of plugins 
@@ -86,3 +86,45 @@ class ExampleCustomFeatureViewPlugin(IPlugin):
 Then add the name of the class `ExampleCustomFeatureViewPlugin` to your `~/.phy/phy_config.py` as below:
 
 `c.TemplateGUI.plugins = ['ExampleCustomFeatureViewPlugin']`
+
+* ### Change colors of clusters in clusterview
+
+save the code below in the plugins directory with some name `foo.py`. 
+ 
+```python
+"""Show how to customize the styling of the cluster view with CSS."""
+
+from phy import IPlugin
+from phy.cluster.supervisor import ClusterView
+
+
+class ExampleClusterViewStylingPlugin(IPlugin):
+    def attach_to_controller(self, controller):
+        # We add a custom CSS style to the ClusterView.
+        ClusterView._styles += """
+
+            /* This CSS selector represents all rows for good clusters. */
+            table tr[data-group='mua'] {
+
+                /* We change the text color. Many other CSS attributes can be changed,
+                such as background-color, the font weight, etc. */
+                color: orange;
+            }
+            table tr[data-group='noise'] {
+
+                /* We change the text color. Many other CSS attributes can be changed,
+                such as background-color, the font weight, etc. */
+                color: red;
+            }
+            table tr[data-group='good'] {
+
+                /* We change the text color. Many other CSS attributes can be changed,
+                such as background-color, the font weight, etc. */
+                color: pink;
+            }
+
+        """
+```
+Then add the name of the class `ExampleClusterViewStylingPlugin` to your `~/.phy/phy_config.py` as below:
+
+`c.TemplateGUI.plugins = ['ExampleClusterViewStylingPlugin']`
