@@ -17,4 +17,5 @@
 
 ## Issues
 * `Step "clustering" failed for reason Command '['mpiexec', '-np', '8', 'spyking-circus-subtask', 'clustering',... `<br/>
-If you saw this error when all shanks were in different spikegroups then group all the shanks into one spikegroup.
+If you saw this error when all shanks were in different spikegroups then group all the shanks into one spikegroup.  
+* Spyking-circus can get some not so clean refractory periods that go away when you manually remove spikes outside the main cluster.  Is the best method to tweak parameters to make spyking-circus conservative and then deal with merging afterward?
