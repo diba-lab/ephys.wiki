@@ -1,13 +1,14 @@
 After a recording, we immediately back up all our data from the hard drive to cloud storage on your personal drive and then copy it over to the "Diba Lab Data" team drive which is accessible from your umich.edu google drive. You can do this by a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line. The second option will probably minimize the number of errors we see while archiving. See the [rclone setup and usage](https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage) page for information on setting up rclone.
 
-List of data we want on team drive here:  
+List of data we DEFINITELY want on team drive here:  
 **Raw Data**:  
 .dat files  
 .xml recording files from open-ephys of Neuralynx  
 .npy files for any events and timestamps
 CPU/recording time synchornization info: (e.g. sync_messages.txt and structure.oebin found in the "recordingn" folders for OpenEphys recordings).  
 Any video tracking files from OptiTrack (.tak, .csv, etc.)
-  
+
+
 **Processed Data**:  
 .nrs files for neuroscope  
 .eeg files if data has been downsampled for sleep scoring or lfp analyses  
