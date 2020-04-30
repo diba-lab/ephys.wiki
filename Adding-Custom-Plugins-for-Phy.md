@@ -1,43 +1,88 @@
-Customization
+## Customization
 
-The phy user directory is ~/.phy/, where ~ is your home directory. On Linux, it is typically /home/username/.phy/.
+* The phy user directory is `~/.phy/`, where `~` is your home directory. On Linux, it is typically `/home/username/.phy/`.
+* The phy user config file is `~/.phy/phy_config.py`. It is a Python file. A default file is automatically created if needed. This file is used to add functionality to existing Phy user interface.
 
-The phy user config file is ~/.phy/phy_config.py. It is a Python file. A default file is automatically created if needed.
-Writing plugins for phy
-
-You can extend the GUI by writing plugins. This involves the following steps:
-
-    Make sure the plugin code is stored in a file that is loaded by phy.
-    Write a plugin by creating a class deriving from phy.IPlugin
-    Add the plugin name to the list of plugins loaded by the GUI.
-
-1. Where to write the code
+## Where to write the code
 
 You can write the code either:
+* In your phy user config file `~/.phy/phy_config.py`
+* Or in a separate Python file saved in `~/.phy/plugins/myplugin.py`
 
-    In your phy user config file ~/.phy/phy_config.py
-    Or in a separate Python file saved in ~/.phy/plugins/myplugin.py
+## How to load the plugins:
+Add the following lines to `~/.phy/phy_config.py`:
+```python
+c = get_config()
+c.Plugins.dirs = [r'path/to/your/plugins/folder']
+c.TemplateGUI.plugins= ['MyPlugin']
 
-Warning: make sure that the same plugin (using the same name) is not defined in two different places, otherwise it might not be loaded properly.
-2. Writing the plugin
+```
+## Below are few examples of plugins 
+* ### Change the number of waveforms and other features
 
-Here is an example of a "hello world" plugin:
+save the code below in the plugins director with some name `foo.py`. 
+ 
+```python
+"""Show how to change the number of displayed spikes in each view."""
 
 from phy import IPlugin
 
-class MyPlugin(IPlugin):
+
+class ExampleNspikesViewsPlugin(IPlugin):
     def attach_to_controller(self, controller):
-        print("Hello world!")
+        """Feel free to keep below just the values you need to change."""
+        controller.n_spikes_waveforms = 100
+        controller.batch_size_waveforms = 1000
+        controller.n_spikes_features = 30000
+        controller.n_spikes_features_background = 1
+        controller.n_spikes_amplitudes = 5000
+        controller.n_spikes_correlograms = 100000
 
-Put this code either in ~/.phy/phy_config.py or in ~/.phy/plugins/myplugin.py. If the latter, remove the possibly existing MyPlugin class definition in ~/.phy/phy_config.py.
+        # Number of "best" channels kept for displaying the waveforms.
+        controller.model.n_closest_channels = 12
 
-When a plugin is activated, the attach_to_controller(controller) function is automatically called with the TemplateController instance as argument. This object gives you programmatic access to all objects, data, and views in the GUI.
-3. Activating the plugin
+        # The best channels are selected among the N closest to the best (peak) channel if their
+        # mean amplitude is greater than this fraction of the peak amplitude on the best channel.
+        # If zero, just the N closest channels are kept as the best channels.
+        controller.model.amplitude_threshold = 0
+```
+Then add the name of the class `ExampleNspikesViewsPlugin` to your `~/.phy/phy_config.py` as below:
 
-Put this line in your ~/.phy/phy_config.py:
+`c.TemplateGUI.plugins = ['ExampleNspikesViewsPlugin']`
 
-c.TemplateGUI.plugins = ['MyPlugin']
+* ### Customize the feature view
 
-Then, launching the GUI should print Hello world!
+save the code below in the plugins director with some name `foo.py`. 
+ 
+```python
+"""Show how to customize the subplot grid specifiction in the feature view."""
 
-## Change the number of waveforms and other features
+import re
+from phy import IPlugin, connect
+from phy.cluster.views import FeatureView
+
+
+def my_grid():
+    """In the grid specification, 0 corresponds to the best channel, 1
+    to the second best, and so on. A, B, C refer to the PC components."""
+    s = """
+    0A,1A   0B,1A   0C,1A   time,1A 1A,1B
+    0A,1B   0B,1B   0C,1B   time,1B 1B,1C
+    0A,1C   0B,1C   0C,1C   time,1C 1C,1A
+    time,0A time,0B time,0C 0A,2A   0A,2B
+    0A,0B   0B,0C   0C,0A   1A,2A   1A,2B
+    """.strip()
+    return [[_ for _ in re.split(" +", line.strip())] for line in s.splitlines()]
+
+
+class ExampleCustomFeatureViewPlugin(IPlugin):
+    def attach_to_controller(self, controller):
+        @connect
+        def on_view_attached(view, gui):
+            if isinstance(view, FeatureView):
+                # We change the specification of the subplots here.
+                view.set_grid_dim(my_grid())
+```
+Then add the name of the class `ExampleCustomFeatureViewPlugin` to your `~/.phy/phy_config.py` as below:
+
+`c.TemplateGUI.plugins = ['ExampleCustomFeatureViewPlugin']`
