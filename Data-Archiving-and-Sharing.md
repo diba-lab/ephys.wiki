@@ -10,8 +10,8 @@ List of data we DEFINITELY want on team drive here:
 
 
 **Processed Data**:  
-.nrs files for neuroscope  
-.eeg files if data has been downsampled for sleep scoring or lfp analyses  
+* .nrs files for neuroscope  
+* .eeg files if data has been downsampled for sleep scoring or lfp analyses  
 
 **Clustering Data**:  
-.clu, etc. files with cluster info depending on which spike-sorting program we settle on!
+* .clu, etc. files with cluster info depending on which spike-sorting program we settle on!
