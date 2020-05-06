@@ -56,6 +56,6 @@ We use rclone to enable command-line transfers from your personal google drive t
   ``>>rclone check (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder``  
 If you see no errors, you are good to do. If you do see an error, you can figure out exactly which files don't match by running the same command with the ``-vv`` flag and looking for and ``ERROR`` messages:
   ``>>rclone check (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder -vv``  
-* Note that rclone should do this along the way and alert you, but better safe than sorry!  
+* Note that rclone should do this along the way and alert you if a file doesn't transfer properly, but better safe than sorry!  
   
 **BIG KNOWN ISSUE**: Google drive has an unwritten 750GB/day per user limit on server side data transfers, which means you likely can't transfer all your recordings to the shared drive in one fell swoop. So, make sure you upload to your personal drive and then rclone copy to the team drive IMMEDIATELY after a recording is finished!
