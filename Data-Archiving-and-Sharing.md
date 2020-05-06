@@ -2,11 +2,11 @@ After a recording, we immediately back up all our data from the hard drive to cl
 
 List of data we DEFINITELY want on team drive here:  
 **Raw Data**:  
-.dat files  
-.xml recording files from open-ephys of Neuralynx  
-.npy files for any events and timestamps
-CPU/recording time synchornization info: (e.g. sync_messages.txt and structure.oebin found in the "recordingn" folders for OpenEphys recordings).  
-Any video tracking files from OptiTrack (.tak, .csv, etc.)
+* .dat files  
+* .xml recording files from open-ephys of Neuralynx  
+* .npy files for any events and timestamps
+* CPU/recording time synchronization info: (e.g. sync_messages.txt and structure.oebin found in the "recording" folders for OpenEphys recordings).  
+* Any video tracking files from OptiTrack (.tak, .csv, etc.)
 
 
 **Processed Data**:  
