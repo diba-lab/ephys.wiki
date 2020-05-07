@@ -6,8 +6,8 @@
       <li> <a href="https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage">rclone</a></li>
       <li> <a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Recording File Structures</a>
         <ul>
-          <li><a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Open Ephys</a><li>
-          <li><a href="https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure">Neuralynx</a><li>
+          <li><a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Open Ephys</a></li>
+          <li><a href="https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure">Neuralynx</a></li>
         </ul>
      </li>
     </ul>     
