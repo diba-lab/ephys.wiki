@@ -13,13 +13,14 @@ test sidebar 1
       <li> <a href="https://github.com/diba-lab/ephys/wiki/Using-Phy">Using Phy</a> </li>
       <li> <a href="https://github.com/diba-lab/ephys/wiki/Adding-Custom-Plugins-for-Phy">Adding Custom Plugins for Phy</a></li>
     <ul>
-  </li>      
+  </li>
+  <li><a href="https://github.com/diba-lab/ephys/wiki/Sleep-Scoring"Sleep Scoring</a> </li>      
 </ul>
 
 
 
 
 
-https://github.com/diba-lab/ephys/wiki/Sleep-Scoring
+
 
 https://github.com/diba-lab/ephys/wiki/Using-Phy
