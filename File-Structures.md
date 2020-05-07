@@ -1,7 +1,4 @@
-All files are shared in a few standard formats/directory structures (folders in italics, required files in bold):  
+All files are shared in a few standard formats/directory structures listed below.
 
-OpenEphys:
-<ul><i>RatName_datestring_timestring_blocknname</i> (blockname is optional but strongly recommended if you have multiple recording blocks in one day)
- <ul><i>experiment1</i>
- </ul>
-</ul>
+All behavioral tracking files (e.g. .tak, .avi, and .csv files from OptiTrack) should be included in the same directory as the .dat file (Neuralynx?) or its top-level parent directory (OpenEphys). In the event one behavioral tracking file spans multiple different ephys recordings, a separate link to the tracking file location should be listed in data-sharing spreadsheet.
+
