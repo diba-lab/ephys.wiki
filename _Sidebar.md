@@ -5,7 +5,7 @@ test sidebar 1
 <ul>
   <li> <a href="https://github.com/diba-lab/ephys/wiki/Home">Home</a>
     <ul>
-      <li> [Home](https://github.com/diba-lab/ephys/wiki/Home) </li>
+      <li> <a href="https://github.com/diba-lab/ephys/wiki/Home">Home</a></li>
       <li>Sub-page two</li>
     </ul>
   </li>
