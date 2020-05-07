@@ -1,7 +1,5 @@
 test sidebar 1  
 
-[Home](https://github.com/diba-lab/ephys/wiki/Home)
-
 <ul>
   <li> <a href="https://github.com/diba-lab/ephys/wiki/Home">Home</a>
     <ul>
@@ -10,3 +8,10 @@ test sidebar 1
     </ul>
   </li>
 </ul>
+
+https://github.com/diba-lab/ephys/wiki/Data-Archiving-and-Sharing
+https://github.com/diba-lab/ephys/wiki/Adding-Custom-Plugins-for-Phy
+https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage
+https://github.com/diba-lab/ephys/wiki/Sleep-Scoring
+https://github.com/diba-lab/ephys/wiki/Spike-Sorting
+https://github.com/diba-lab/ephys/wiki/Using-Phy
