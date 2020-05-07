@@ -1,1 +1,1 @@
-test footer
+Use Sidebar to navigate pages!
