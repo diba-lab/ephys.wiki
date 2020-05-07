@@ -1,0 +1,1 @@
+Data shared in OpenEphys file formats should match its native directory structure shown below:
