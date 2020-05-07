@@ -4,11 +4,12 @@
   <li> <a href="https://github.com/diba-lab/ephys/wiki/Data-Archiving-and-Sharing">Data Archiving and Sharing</a>
     <ul>
       <li> <a href="https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage">rclone</a></li>
-      <li> <a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Recording File Structures</a></li>
+      <li> <a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Recording File Structures</a>
         <ul>
           <li><a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Open Ephys</a><li>
           <li><a href="https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure">Neuralynx</a><li>
         </ul>
+     </li>
     </ul>     
   </li>
   <li> <a href="https://github.com/diba-lab/ephys/wiki/Spike-Sorting">Spike Sorting</a>
