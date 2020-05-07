@@ -16,11 +16,3 @@ test sidebar 1
   </li>
   <li><a href="https://github.com/diba-lab/ephys/wiki/Sleep-Scoring">Sleep Scoring</a> </li>      
 </ul>
-
-
-
-
-
-
-
-https://github.com/diba-lab/ephys/wiki/Using-Phy
