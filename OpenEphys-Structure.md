@@ -2,7 +2,7 @@ Data shared in OpenEphys file formats should match its native directory structur
 
 <ul>&#8964;<i>RatName_datestring_timestring_*blocknname*</i> 
  <ul>><i>experiment1</i>
-  <ul>&#9658;<i>recording1</i></ul>
+  <ul>&#9654;<i>recording1</i></ul>
   <ul>&#9660;<i>recording2</i>
     <ul>&#9660;<i>continuous</i>
       <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
