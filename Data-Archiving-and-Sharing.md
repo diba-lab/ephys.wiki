@@ -1,5 +1,11 @@
-After a recording, we immediately back up all our data from the hard drive to cloud storage on your personal drive and then copy it over to the "Diba Lab Data" team drive which is accessible from your umich.edu google drive. You can do this by a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line. The second option will probably minimize the number of errors we see while archiving. See the [rclone setup and usage](https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage) page for information on setting up rclone.
+All recording sessions need to be backed up and logged in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1RlM6lEP0MoXv0Xm1zEh8naEICRsdsLicPHFy0mMZ4f4/edit#gid=0) for easy access and sharing. How do we do this?  
 
+1) After a recording, we immediately back up all our data from the hard drive to cloud storage on your personal drive and then copy it over to the "Diba Lab Data" team drive which is accessible from your umich.edu google drive. You can do this by a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line. The second option will probably minimize the number of errors we see while archiving. See the [rclone setup and usage](https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage) page for information on setting up rclone.  
+  
+2) Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1RlM6lEP0MoXv0Xm1zEh8naEICRsdsLicPHFy0mMZ4f4/edit#gid=0).  
+  
+3) After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder.
+  
 Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!   
 **Raw Data**:  
 * .dat files  
