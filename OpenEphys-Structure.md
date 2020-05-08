@@ -13,7 +13,13 @@ Data shared in OpenEphys file formats should match its native directory structur
        </ul>
       </ul>
      </ul>
-     <ul>&#9660;<i>events</i><b>...in progress here...</b></ul>
+     <ul>&#9660;<i>events</i>
+      <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
+       <ul>&#9658;<i>TTL_1</i>
+        <ul><b>channels.npy, channel_states.npy, timestamps.npy, full_words.npy<b>
+        </ul>
+       </ul>
+     </ul>
     </ul>
    </ul>
   </ul>
