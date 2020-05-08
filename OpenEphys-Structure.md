@@ -22,9 +22,9 @@ Data shared in OpenEphys file formats should match its native directory structur
     </ul>
    </ul>
   </ul>
- <ul>&#9658;<i>experiment2_<b>*block2name</b></i><font color="red"> (If you have multiple "experiment" folders, make it clear what each is in the spreadsheet. e.g. if you had to plug and unplug the cable and stopped the recording, note that. Alternatively, if experiment1 is pre-sleep and experiment2 is track running, either append "-pre" and "-track" to the folders or provide separate links to each experiment folder in spreadsheet)</font></ul>
+ <ul>&#9658;<i>experiment2_<b>*block2name*</b></i><font color="red"> </ul>
 </ul>
 
-Still in progress...  
+(If you have multiple "experiment" folders, make it clear what each is in the spreadsheet. e.g. if you had to plug and unplug the cable and stopped the recording, note that. Alternatively, if experiment1 is pre-sleep and experiment2 is track running, either append "-pre" and "-track" to the folders or provide separate links to each experiment folder in spreadsheet)</font></ul>
 
 *blockname is optional but strongly recommended if you have multiple recording blocks in one day)
