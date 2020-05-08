@@ -22,9 +22,7 @@ Data shared in OpenEphys file formats should match its native directory structur
     </ul>
    </ul>
   </ul>
- <ul>&#9658;<i>experiment2_<b>*block2name*</b></i><font color="red"> </ul>
+ <ul>&#9658;<i>experiment2_<b>*block2name*</b></i> </ul>
 </ul>
 
-(If you have multiple "experiment" folders, make it clear what each is in the spreadsheet. e.g. if you had to plug and unplug the cable and stopped the recording, note that. Alternatively, if experiment1 is pre-sleep and experiment2 is track running, either append "-pre" and "-track" to the folders or provide separate links to each experiment folder in spreadsheet)</font></ul>
-
-*blockname is optional but strongly recommended if you have multiple recording blocks in one day)
+*blocknames and blockname1, blockname2, etc. are not required if you have only one session in that folder.  They ARE required if you have multiple sessions. e.g. if Utku recorded both pre-sleep, then stopped the recording, and then put the animal on the track and started recording again for animal AG on December 22, 2019 starting at 4:01:10am, he would label as follows:  AG_2019-12-22_04-01-10_PRE_TRACK(top level folder), experiment1_PRE, experiment2_TRACK.  He would then provide a separate link to each folder (experiment1_PRE and experiment2_TRACK) in the spreadsheet.
