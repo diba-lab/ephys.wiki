@@ -1,8 +1,8 @@
 Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them):  
 
-<ul>&#9660;<i>RatName_datestring_timestring_*blockname*</i> 
+<ul>&#9660;<i>RatName_datestring_timestring_<b>*blockname*</b></i> 
  <ul><b>settings.xml<b></ul>
- <ul>&#9660;<i>experiment1</i>
+ <ul>&#9660;<i>experiment1_<b>*block1name*</b></i>
  <ul><b>sync_messages.txt, structure.oebin<b></ul>
   <ul>&#9658;<i>recording1</i></ul>
   <ul>&#9660;<i>recording2</i>
@@ -22,7 +22,7 @@ Data shared in OpenEphys file formats should match its native directory structur
     </ul>
    </ul>
   </ul>
- <ul>&#9658;<i>experiment2</i><font color="red"> (If you have multiple "experiment" folders, make it clear what each is in the spreadsheet. e.g. if you had to plug and unplug the cable and stopped the recording, note that. Alternatively, if experiment1 is pre-sleep and experiment2 is track running, either append "-pre" and "-track" to the folders or provide separate links to each experiment folder in spreadsheet)</font></ul>
+ <ul>&#9658;<i>experiment2_<b>*block2name</b></i><font color="red"> (If you have multiple "experiment" folders, make it clear what each is in the spreadsheet. e.g. if you had to plug and unplug the cable and stopped the recording, note that. Alternatively, if experiment1 is pre-sleep and experiment2 is track running, either append "-pre" and "-track" to the folders or provide separate links to each experiment folder in spreadsheet)</font></ul>
 </ul>
 
 Still in progress...  
