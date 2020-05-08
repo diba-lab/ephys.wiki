@@ -1,6 +1,6 @@
 Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them):  
 
-<ul>&#9660;<i>RatName_datestring_timestring_*blocknname*</i> 
+<ul>&#9660;<i>RatName_datestring_timestring_*blockname*</i> 
  <ul><b>settings.xml<b></ul>
  <ul>&#9660;<i>experiment1</i>
  <ul><b>sync_messages.txt, structure.oebin<b></ul>
