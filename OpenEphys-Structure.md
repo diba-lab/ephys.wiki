@@ -1,8 +1,8 @@
 Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them):  
 
-<ul>&#9654;<i>RatName_datestring_timestring_*blocknname*</i> 
- <ul>><i>experiment1</i>
-  <ul>&#9654;<i>recording1</i></ul>
+<ul>&#9660;<i>RatName_datestring_timestring_*blocknname*</i> 
+ <ul>&#9660;<i>experiment1</i>
+  <ul>&#9658;<i>recording1</i></ul>
   <ul>&#9660;<i>recording2</i>
     <ul>&#9660;<i>continuous</i>
       <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
