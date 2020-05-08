@@ -1,7 +1,20 @@
-Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, required files in bold):  
+Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them):  
 
-<ul><i>&#9660;RatName_datestring_timestring_*blocknname*</i> 
- <ul><i>experiment1</i>
+<ul>&#8964;<i>RatName_datestring_timestring_*blocknname*</i> 
+ <ul>><i>experiment1</i>
+  <ul>&#9658;<i>recording1</i></ul>
+  <ul>&#9660;<i>recording2</i>
+    <ul>&#9660;<i>continuous</i>
+      <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
+       <ul><i>continuous<i>
+        <ul><b>continuous.dat, timestamps.npy</b><ul>
+       </ul>
+      </ul>
+     </ul>
+     <ul>&#9660;<i>events</i><b>...in progress here...</b></ul>
+    </ul>
+   </ul>
+  </ul>
  </ul>
 </ul>
 
