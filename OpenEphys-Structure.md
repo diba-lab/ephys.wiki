@@ -6,7 +6,7 @@ Data shared in OpenEphys file formats should match its native directory structur
   <ul>&#9660;<i>recording2</i>
     <ul>&#9660;<i>continuous</i>
       <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
-       <ul><i>continuous<i>
+       <ul>&#9658;<i>continuous<i>
         <ul><b>continuous.dat, timestamps.npy</b><ul>
        </ul>
       </ul>
