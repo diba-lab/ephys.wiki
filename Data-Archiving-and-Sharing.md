@@ -23,3 +23,7 @@ Here is a list of data we DEFINITELY want on the shared drive. Make sure you cop
 
 **Clustering Data**:  
 * .clu, etc. files with cluster info depending on which spike-sorting program we settle on!
+  
+**Sleep Scoring Data**  
+  
+**All Other Relevant Data That May be Missed Here**
