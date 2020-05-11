@@ -1,6 +1,6 @@
 All recording sessions need to be backed up and logged in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798) for easy access and sharing. How do we do this?  
 
-(IGNORE SECTIONs 1 AND 3 UNTIL WE FIGURE OUT HOW TO TXFR DATA TO THE SHARED DRIVE)
+(DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO TXFR DATA THEIR SAFELY AND EFFICIENTLY)
 1) After a recording, we immediately back up all our data from the hard drive to cloud storage on your personal drive and then copy it over to the "Diba Lab Data" team drive which is accessible from your umich.edu google drive. You can do this by a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line. The second option will probably minimize the number of errors we see while archiving. See the [rclone setup and usage](https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage) page for information on setting up rclone.  
   
 <b>2) Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798).</b> 
