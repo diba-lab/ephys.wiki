@@ -8,8 +8,9 @@ We use rclone to enable command-line transfers from your personal google drive t
   b) Create a new project if you haven't already (click on plus sign in the middle of the screen to do so). I named mine "my umich drive rclone"  
   c) Under “ENABLE APIS AND SERVICES” search for “Drive”, and enable the “Google Drive API”.  
   d) Click “Credentials” in the left-side panel (not “Create credentials”, which opens the wizard). If you haven't already set the OAuth consent screen product name, click the bottom toward the top right to do so, and fill in rclone for the product name. Then click “Create credentials” (+ sign next to "Credentials" toward the top of the screen), then “OAuth client ID” (Note that you will NOT see "OAuth client ID" if you don't set up the consent screen first).  
-  e) Choose an application type of “other”, and click “Create”. (the default name is fine)  
-  f) It will show you a client ID and client secret. Use these values in rclone config to add a new remote or edit an existing remote.  
+  e) Choose "Internal" for user type.
+  f) Choose an application type of “other”, and click “Create”. (the default name is fine)  
+  g) It will show you a client ID and client secret. Use these values in rclone config to add a new remote or edit an existing remote.  
 
 3) Type in the following command in bash and follow the directions (note that you will do this two times, once for your personal google drive and a second time for the shared/team drive):  
   ``>> rclone config``  
