@@ -7,7 +7,7 @@ All recording sessions need to be backed up and logged in the lab [spreadsheet](
  
 3) After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder.
   
-Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!  
+Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!  If your data doesn't match this structure, be sure to note this in the spreadsheet.
   
 
 **Raw Data**:  
