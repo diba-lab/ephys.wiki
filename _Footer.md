@@ -1,1 +1,0 @@
-Use Sidebar to navigate pages!
