@@ -10,15 +10,7 @@ e.g., I would type the following to transfer my recording from Rat615 on 2/14/20
   
 * Note that the ``-drive-server-side-across-configs`` flag is vital! Without it you will be downloading and then re-uploading instead of using google's servers to transfer everything. The ``-P`` flag is also important to display real-time progress on your transfer.</ul>
   
-3) Do an integrity check to make sure all your files copied over correctly.
-
-
-<ul> You can use linux style commands to copy a folder from your personal drive to the team drive in the following manner: ``>> rclone copy --drive-server-side-across-configs (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder -P``  
-  e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
-  ``>> rclone copy --drive-server-side-across-configs umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
-* Note that the ``-drive-server-side-across-configs`` flag is vital! Without it you will be downloading and then re-uploading instead of using google's servers to transfer everything. The ``-P`` flag is also important to display real-time progress on your transfer.</ul>
-  
-Once you are done, you need to do a final check for file integrity to make sure nothing got corrupted along the way:
+3) Do an integrity check to make sure all your files copied over correctly:  
   ``>>rclone check (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder``  
 If you see no errors, you are good to do. If you do see an error, you can figure out exactly which files don't match by running the same command with the ``-vv`` flag and looking for and ``ERROR`` messages:
   ``>>rclone check (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder -vv``  
