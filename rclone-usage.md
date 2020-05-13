@@ -16,6 +16,7 @@ If you see no errors, you are good to do. If you do see an error, you can figure
   ``>>rclone check (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder -vv``  
 * Note that rclone should do this along the way and alert you if a file doesn't transfer properly, but better safe than sorry!  
 
+<u>Other Notes</u>  
 You can also use a similar method to transfer from your local computer, e.g.:  
   ``>> rclone copy /data/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``
   
