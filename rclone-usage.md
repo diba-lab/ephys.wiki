@@ -2,7 +2,8 @@ You can use rclone to copy entire folders over via the command line, either from
 
 1) Do a dry run using rclone copy with the ``--dry-run`` flag to ensure you have entered everything correctly:  
 ``>> rclone copy --drive-server-side-across-configs (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder -P``  
-  
+e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
+  ``>> rclone copy --drive-server-side-across-configs umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
 2) Do the real copy.  
   
 3) Do an integrity check to make sure all your files copied over correctly.
