@@ -11,7 +11,7 @@ You can use rclone to copy entire folders over via the command line, either from
   ``>> rclone copy --drive-server-side-across-configs (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder -P``  
   e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
   ``>> rclone copy --drive-server-side-across-configs umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
-* Note that the ``-drive-server-side-across-configs`` flag is vital! Without it you will be downloading and then re-uploading instead of using google's servers to transfer everything. The ``-P`` flag is also important to display real-time progress on your transfer.<ul>
+* Note that the ``-drive-server-side-across-configs`` flag is vital! Without it you will be downloading and then re-uploading instead of using google's servers to transfer everything. The ``-P`` flag is also important to display real-time progress on your transfer.</ul>
   
 Once you are done, you need to do a final check for file integrity to make sure nothing got corrupted along the way:
   ``>>rclone check (your_drive_name_here):/path_to_folder (team_drive_name_here):/path_to_teamdrive_folder``  
