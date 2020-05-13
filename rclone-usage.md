@@ -1,7 +1,7 @@
 You can use rclone to copy entire folders over via the command line, either from your desktop the google drive, or between your personal google drive and the lab team drive. To do so, you need to first [set-up rclone](https://github.com/diba-lab/ephys/wiki/rclone-setup/). Once that is done, you can copy things over from your personal google drive to the team drive as follows:
 
-1) Do a dry run using rclone copy with the ``--dry-run`` flag to ensure you have entered everything correctly:  
-``>> rclone copy --drive-server-side-across-configs (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder -P``  
+1) Do a dry run using rclone copy to ensure you have entered everything correctly:  
+``>> rclone copy --drive-server-side-across-configs --dry-run (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder -P``  
 e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
   ``>> rclone copy --drive-server-side-across-configs umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
 2) Do the real copy.  
