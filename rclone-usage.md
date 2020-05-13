@@ -5,7 +5,10 @@ You can use rclone to copy entire folders over via the command line, either from
 e.g., I would type the following to transfer my recording from Rat615 on 2/14/2020:  
   ``>> rclone copy --drive-server-side-across-configs --dry-run umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
 
-2) Do the real copy.  
+2) Do the real copy. Use the same format as step 1 but with the ``--dry-run`` removed, e.g.:  
+``>> rclone copy --drive-server-side-across-configs umich_mydrive:/Rat615/Rat615_2020-02-14_09-57-16/ diba_teamdrive:/Nat/Rat615/Rat615_2020-02-14_09-57-16/  -P``  
+  
+* Note that the ``-drive-server-side-across-configs`` flag is vital! Without it you will be downloading and then re-uploading instead of using google's servers to transfer everything. The ``-P`` flag is also important to display real-time progress on your transfer.</ul>
   
 3) Do an integrity check to make sure all your files copied over correctly.
 
