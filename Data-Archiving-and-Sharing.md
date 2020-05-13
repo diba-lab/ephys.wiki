@@ -8,7 +8,7 @@ The second option will probably minimize the number of errors we see while archi
   
 <b>2) Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798), including a link to the folder. If you are linking directly to your personal drive, make sure to include everyone in the lab on the share list as <u>VIEW ONLY</u> (default setting is to allow editing)</b> 
  
-3) After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder.
+3) After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder. Check out [here](https://github.com/diba-lab/ephys/tree/master/helpers/archiving/rclone) for helpful files to use with rclone for transferring over clustering specific files.
   
 Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!  If your data doesn't match this structure, be sure to note this in the spreadsheet.
   
