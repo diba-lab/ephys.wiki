@@ -4,7 +4,7 @@ All recording sessions need to be backed up and logged in the lab [spreadsheet](
 * a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or   
 * b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line.  
   
-The second option will probably minimize the number of errors we see while archiving. See the [rclone setup and usage](https://github.com/diba-lab/ephys/wiki/rclone-setup-and-usage) page for information on setting up rclone. (DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO COPY DATA SAFELY AND EFFICIENTLY)
+The second option will probably minimize the number of errors we see while archiving. See the [rclone setup](https://github.com/diba-lab/ephys/wiki/rclone-setup/) and [usage](https://github.com/diba-lab/ephys/wiki/rclone-usage) pages. (DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO COPY DATA SAFELY AND EFFICIENTLY)
   
 <b>2) Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798), including a link to the folder. If you are linking directly to your personal drive, make sure to include everyone in the lab on the share list as <u>VIEW ONLY</u> (default setting is to allow editing)</b> 
  
