@@ -15,15 +15,16 @@ Prior to running script, you will need
 2) a .params file setting parameters for spikesorting. Here's a sample .params file.
 
 
-
-
-
 ## Exporting data for Phy
 `spyking-circus path/mydata.extension -m converting -c N` <br/>
 
-## Most likely parameters to be used
-`radius = 140` (in .prb file) <br/>
-`cut_off = 300, auto` (in .params file)
+## Some key parameters in the .params file
+`overwrite      = True` Seems to run better with overwrite, but make sure your dat file is backed up!
+`radius         = 50` (in .prb file or .params file) Some set this to the maximum radius a signal can be detected. But since Spyking Circus automatically includes any channels with signal > threshold, a shorter radius seems to be more appropriate and make things run faster. 
+`N_t            = 1.5` The default value of 3 ms is unnecessarily high and will slow things down.  
+`peaks          = both` Some spikes are detected as positive peaks. 
+`nb_repeats     = 10` for longer files, it's better to set this to a larger value. It doesn't actually slow things down much but makes sure fewer spikes are missed.
+`cut_off = 300, auto` If you have some unusual artefacts, you can increase the filter to 500 Hz. 
 
 
 ## Issues
