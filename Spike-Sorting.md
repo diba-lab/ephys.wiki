@@ -30,6 +30,7 @@ Prior to running script, you will need
 `nb_repeats     = 10` for longer files, it's better to set this to a larger value. It doesn't actually slow things down much but makes sure fewer spikes are missed.
 
 `cut_off = 300, auto` If you have some unusual artefacts, you can increase the filter to 500 Hz. <br/>
+
 `cc_overlap     = 0.9` By default S.C. is a bit overagressive in merging templates. It's currently easier to merge offline than split offline, so a more conservative initial merge is preferrable<br/>
 
 ## Issues
