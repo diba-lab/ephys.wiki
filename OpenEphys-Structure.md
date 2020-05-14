@@ -8,7 +8,7 @@ Data recorded in OpenEphys can be shared in its native directory structure shown
   <ul>&#9660;<i>recording2</i>
     <ul>&#9660;<i>continuous</i>
       <ul>&#9660;<i>Rhythm_FPGA-100.0</i>
-       <ul>&#9658;<i>continuous<i>
+       <ul>&#9658;<i>continuous</i>
         <ul><b>continuous.dat, timestamps.npy</b></ul>
        </ul>
       </ul>
