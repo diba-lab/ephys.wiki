@@ -14,7 +14,7 @@ Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsh
 ## Upload any post-processed data  
 After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder. Check out [here](https://github.com/diba-lab/ephys/tree/master/helpers/archiving/rclone) for helpful files to use with rclone for transferring over clustering specific files.
 
-# Data to archive/share  
+### <u>Data to archive/share</u>  
 Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!  If your data doesn't match this structure, be sure to note this in the spreadsheet.
   
 
