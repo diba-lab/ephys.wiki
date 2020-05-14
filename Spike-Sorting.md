@@ -1,3 +1,5 @@
+To perform spike sorting you need to 1) run an automated clustering program (e.g. klustakwik or Spyking Circus) and then 2) check the results in Phy and perform manual clustering, if necessary.  See [this page](https://phy.readthedocs.io/en/latest/sorting_user_guide/#a-typical-approach-to-manual-clustering) for a great reference on how to manually cluster.  
+
 ## Spyking Circus ##
 ## Installation
 SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs.io/en/latest/index.html
