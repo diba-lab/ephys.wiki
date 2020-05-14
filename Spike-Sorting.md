@@ -1,6 +1,6 @@
 ## Spyking Circus ##
-# has fairly good documentation: https://spyking-circus.readthedocs.io/en/latest/index.html
 ## Installation
+SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs.io/en/latest/index.html
 * ### Using Conda
     `wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh `<br/>
 `bash Miniconda-latest-Linux-x86_64.sh `<br/>
