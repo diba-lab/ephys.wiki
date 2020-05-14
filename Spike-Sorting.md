@@ -1,16 +1,22 @@
 ## Spyking Circus ##
 ## Installation
 SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs.io/en/latest/index.html
-* ### Using Conda
+### Using Conda
     `wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh `<br/>
 `bash Miniconda-latest-Linux-x86_64.sh `<br/>
 `conda create -n circus python=3.6` <br/>
 `conda activate circus `<br/>
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
 
+## WARNING
+To run well SpyKING circus will OVERWRITE your .dat file. *Make sure you have it backed up!#
+
+Prior to running script, you will need 
+1) a .prb file detailing your probes geometry. Here's a sample .prb file.
+2) a .params file setting parameters for spikesorting. Here's a sample .params file.
 
 
-Prior to running schrip
+
 
 
 ## Exporting data for Phy
