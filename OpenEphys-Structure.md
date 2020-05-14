@@ -1,4 +1,4 @@
-Data shared in OpenEphys file formats should match its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them):  
+Data recorded in OpenEphys can be shared in its native directory structure shown below (folders in italics, minimum required files in bold, underlined files if you've got them). Alternatively, you can share everything in one folder as long as you include all the <b>required</b> files listed below:  
 
 <ul>&#9660;<i>RatName_datestring_timestring_<b>*blockname*</b></i> 
  <ul><b>settings.xml<b></ul>
