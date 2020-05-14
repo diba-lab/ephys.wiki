@@ -1,4 +1,5 @@
-# Spyking Circus
+## Spyking Circus ##
+# has fairly good documentation: https://spyking-circus.readthedocs.io/en/latest/index.html
 ## Installation
 * ### Using Conda
     `wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh `<br/>
@@ -6,6 +7,11 @@
 `conda create -n circus python=3.6` <br/>
 `conda activate circus `<br/>
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
+
+
+
+Prior to running schrip
+
 
 ## Exporting data for Phy
 `spyking-circus path/mydata.extension -m converting -c N` <br/>
