@@ -1,6 +1,8 @@
-All files are shared in a few standard formats/directory structures listed here:  
+The standard formats/directory structures we use are listed here:  
 [OpenEphys](https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure)  
-[Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure)
+[Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure)  
+  
+Note that you don't need to necessarily use the same directory structure as listed above as long as you include all the required files in the above links.
 
 All behavioral tracking files (e.g. .tak, .avi, and .csv files from OptiTrack) should be included in the same directory as the .dat file (Neuralynx?) or its top-level parent directory (OpenEphys). In the event one behavioral tracking file spans multiple different ephys recordings, a separate link to the tracking file location should be listed in data-sharing spreadsheet.
 
