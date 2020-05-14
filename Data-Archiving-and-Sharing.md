@@ -2,7 +2,7 @@ All recording sessions need to be backed up and logged in the lab [spreadsheet](
 
 ## 1) Back it up immediately!
 
-1) After a recording, we immediately back up all our data from the hard drive to cloud storage on your personal drive and then copy it over to the "Diba Lab Data" team drive which is accessible from your umich.edu google drive. You can do this by:  
+After a recording, immediately transfer your data from the hard drive to cloud storage on your personal google drive and then copy it over to the "Diba Lab Data" team drive (accessible from your umich.edu google drive). You can do this by:  
 * a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or   
 * b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line.  
   
