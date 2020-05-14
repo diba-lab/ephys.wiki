@@ -8,7 +8,7 @@ SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs
 `conda activate circus `<br/>
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
 
-###  WARNING: To run well SpyKING circus will OVERWRITE your .dat file. Make sure you have it backed up!
+###  WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file. Make sure you have it backed up!
 
 Prior to running script, you will need 
 1) a .prb file detailing your probes geometry. Here's a sample .prb file.
