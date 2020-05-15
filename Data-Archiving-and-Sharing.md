@@ -9,7 +9,8 @@ After a recording, immediately transfer your data from the hard drive to cloud s
 Option b will probably minimize the number of errors we see while archiving. See the [rclone setup](https://github.com/diba-lab/ephys/wiki/rclone-setup/) and [usage](https://github.com/diba-lab/ephys/wiki/rclone-usage) pages. (DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO COPY DATA SAFELY AND EFFICIENTLY)
 
 ## 2) Log the session  
-Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798), including a link to the folder where the data lives (preferably on the team drive). If you are linking directly to your personal drive, make sure to include everyone in the lab on the share list as <u>VIEW ONLY</u> (default setting is to allow editing)
+Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsheets/d/1EV-KYkCYuO9a7rKfMy6BN3XBzPwUv14-apfISGo-d_0/edit#gid=1857253798), including a link to the folder where the data lives (preferably on the team drive). If you are linking directly to your personal drive, make sure to include everyone in the lab on the share list as <u>VIEW ONLY</u> and select the "Only share with specific people" option" (default setting is to allow editing).   
+
  
 ## 3) Upload any post-processed data  
 After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder. Check out [here](https://github.com/diba-lab/ephys/tree/master/helpers/archiving/rclone) for helpful files to use with rclone for transferring over clustering specific files.
