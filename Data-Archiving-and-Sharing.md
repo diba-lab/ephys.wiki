@@ -6,6 +6,8 @@ After a recording, immediately transfer your data from the hard drive to cloud s
 * a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or   
 * b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line.  
   
+![](https://github.com/diba-lab/ephys/blob/master/helpers/archiving/rclone/Correct%20Share%20settings%20for%20drive.png)
+  
 Option b will probably minimize the number of errors we see while archiving. See the [rclone setup](https://github.com/diba-lab/ephys/wiki/rclone-setup/) and [usage](https://github.com/diba-lab/ephys/wiki/rclone-usage) pages. (DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO COPY DATA SAFELY AND EFFICIENTLY)
 
 ## 2) Log the session  
