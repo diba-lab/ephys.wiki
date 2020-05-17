@@ -10,7 +10,7 @@ SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs
 `conda activate circus `<br/>
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
 ```diff
-###  WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file. Make sure you have it backed up! in red
+! WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file. Make sure you have it backed up! in red
 ```
 Prior to running script, you will need 
 1) a .prb file detailing your probes geometry. [Here's a sample .prb file](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/Buz64Buz32.prb) for a recording with a Buzsaki32 and a Buzsaki64 probe. [Here's another](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.prb) for a 32-channel MINT uLED probe.
