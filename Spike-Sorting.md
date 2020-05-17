@@ -10,8 +10,6 @@ SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs
 `conda activate circus `<br/>
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
 
-In his beard lived three <span style="color:red">cardinals</span>.
-<span style="color:red">WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file</span>.
 ```diff
 -! WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file.
 - Make sure you have it backed up!
