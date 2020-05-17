@@ -11,8 +11,8 @@ SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs
  `(circus) >> conda install -c conda-forge -c anaconda -c spyking-circus spyking-circus`<br/>
 
 ```diff
-- ##! WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file.## 
-Make sure you have it backed up!
+-! WARNING: To run smoothly SpyKING circus will OVERWRITE your .dat file.
+- Make sure you have it backed up!
 ```
 
 Prior to running script, you will need 
