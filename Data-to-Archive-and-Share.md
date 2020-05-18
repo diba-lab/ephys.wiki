@@ -1,4 +1,3 @@
-## <u>Data to archive/share</u>  
 Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory structure ([OpenEphys](https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure) or [Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure))!  If your data doesn't match this structure, be sure to note this in the spreadsheet and in an "Experiment Notes.txt" file in the shared folder.
 
 **Raw Data** (see [OpenEphys](https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure) or [Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure) for more guidance):  
