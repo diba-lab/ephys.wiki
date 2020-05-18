@@ -21,10 +21,4 @@ Here is a list of data we DEFINITELY want on the shared drive. Make sure you cop
   
 **All Other Relevant Data That May be Missed Here**
 
-The standard formats/directory structures we use are listed here:  
-[OpenEphys](https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure)  
-[Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure)  
-  
-<b>Note that you don't necessarily need to use the same directory structure as listed above as long as you include all the required files in the above links.</b>
-
 
