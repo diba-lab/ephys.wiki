@@ -37,7 +37,7 @@ to remove (`Kill Template`) those obvious noise clusters. This will help exporti
 ## Some key parameters in the .params file
 `overwrite      = True` Seems to run better with overwrite, but make sure your dat file is backed up!
 
-`radius         = 50` (in .prb file or .params file) Some set this to the maximum radius a signal can be detected. But since Spyking Circus automatically includes any channels with signal > threshold, a shorter radius seems to be more appropriate and make things run faster. 
+`radius         = 40` (in .prb file or .params file). The radius is the distance of signals that you **definitely** want included in the template, even if no spikes were detected there. Some set this to the maximum radius a signal can be detected, but since Spyking Circus automatically includes any channels with signal > threshold, a shorter radius seems to be more appropriate and make things run faster.  
 
 `N_t            = 1.5` The default value of 3 ms is unnecessarily high and will slow things down.  
 
@@ -47,7 +47,7 @@ to remove (`Kill Template`) those obvious noise clusters. This will help exporti
 
 `cut_off = 300, auto` If you have some unusual artefacts, you can increase the filter to 500 Hz. <br/>
 
-`cc_overlap     = 0.9` By default S.C. is a bit overagressive in merging templates. It's currently easier to merge offline than split offline, so a more conservative initial merge is preferrable<br/>
+`auto_mode     = 0.9` By default S.C. is a bit overagressive in merging templates. It's currently easier to merge offline than split offline, so a more conservative initial merge is preferrable. My impression (KD) is that this is the single most relevant parameter. I haven't tried all combinations but even with `cc_overlap = 0.75` merging was more conservative when auto_mode was increased. <br/>
 
 ## Issues
 * `Step "clustering" failed for reason Command '['mpiexec', '-np', '8', 'spyking-circus-subtask', 'clustering',... `<br/>
