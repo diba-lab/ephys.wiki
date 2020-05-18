@@ -24,7 +24,7 @@ Prior to running script, you will need
 If you have a lot of artifacts of noisy clusters in your data, it is recommended that you use 
 `circus-gui-matlab path/mydata.extension`
 to remove (`Kill Template`) those obvious noise clusters. This will help exporting and clustering data run easier, using less memory. But keep in mind that it may affect your 'mua' estimates down the line. 
-`Save` will save these as a separate "-1" cluster.
+`Save` will save these as a separate "-1" files in the folder with the .hdf5 files.
 
 ## Exporting data for Phy
 `spyking-circus path/mydata.extension -m converting -c N` <br/>
