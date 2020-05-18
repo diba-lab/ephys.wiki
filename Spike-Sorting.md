@@ -21,10 +21,13 @@ Prior to running script, you will need
 
 ## Removing noise clusters
 If you have a lot of artifacts of noisy clusters in your data, it is recommended that you use 
-`circus-gui-matlab path/mydata.extension`
+`circus-gui-matlab path/mydata.dat`
 to remove (`Kill Template`) those obvious noise clusters. This will help exporting and clustering data run easier, using less memory. But keep in mind that it may affect your 'mua' estimates down the line. 
 `Save` will save these as a separate "-1" files in the folder with the .hdf5 files.
-* Note that you can modify the matlab-gui by editing SortingGUI.m (use which command in matlab to find the folder). I prefer to set MaxDelay=25 (rather than the default 50).
+* To export the matlab-gui edited clusters to phy, you will need to specify `spyking-circus path/mydata.dat -e 1 -m converting` 
+* Note that you can modify the matlab-gui by editing SortingGUI.m (use which command in matlab to find the folder). I prefer to set MaxDelay=25 (rather than the default 50). Bin size = 1 can be set in the gui itself.
+
+
 
 ## Exporting data for Phy
 `spyking-circus path/mydata.extension -m converting -c N` <br/>
