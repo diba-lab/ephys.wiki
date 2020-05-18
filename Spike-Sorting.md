@@ -20,8 +20,15 @@ Prior to running script, you will need
 2) a .params file setting parameters for spikesorting. Here's a sample .params file. [Here's another](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.params) for a 32-channel MINT uLED probe.
 
 
+## Removing noise clusters
+It is recommended that you use 
+`circus-gui-matlab path/mydata.extension`
+to remove obvious noise clusters. This will help exporting and clustering data run easier, using less memory. But keep in mind that it will affect your 'mua' estimates down the line.
+
 ## Exporting data for Phy
 `spyking-circus path/mydata.extension -m converting -c N` <br/>
+
+
 
 ## Some key parameters in the .params file
 `overwrite      = True` Seems to run better with overwrite, but make sure your dat file is backed up!
@@ -40,7 +47,7 @@ Prior to running script, you will need
 
 ## Issues
 * `Step "clustering" failed for reason Command '['mpiexec', '-np', '8', 'spyking-circus-subtask', 'clustering',... `<br/>
-If you saw this error when all shanks were in different spikegroups then group all the shanks into one spikegroup.  
+We seem to see this error when we put different shanks in different spikegroups. Having just one spikegroup solves this issue.  
 * Spyking-circus can get some not so clean refractory periods that go away when you manually remove spikes outside the main cluster.  Is the best method to tweak parameters to make spyking-circus conservative and then deal with merging afterward?
 * In .params file when you select `export_pcs = "some"`, it only export the PCs for a fixed number of spikes randomly selected within each cluster. The default value is fixed to 500. So it means that you'll have at max 500*nb_clusters PCs. This is not ideal for long recordings and affects Phy visaualization (refer to the figure below). So use `export_pcs = all`. ([#249](https://github.com/spyking-circus/spyking-circus/issues/249))
 * If using `export_pcs = all` leads to memory error, then use `circus-gui-matlab` to delete noisy templates. This will significantly reduce the number of features/templates and the size of exported data.
