@@ -1,12 +1,12 @@
 ## <u>Data to archive/share</u>  
 Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory structure ([OpenEhys](https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure) or [Neuralynx](https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure))!  If your data doesn't match this structure, be sure to note this in the spreadsheet and in an "Experiment Notes.txt" file in the shared folder.
-  
 
 **Raw Data**:  
 * .dat files  
 * .xml recording files from Open-Ephys or Neuralynx  
 * .npy files for any events and timestamps
 * CPU/recording time synchronization info: (e.g. sync_messages.txt and structure.oebin found in the "recording" folders for OpenEphys recordings).  
+* Any other neural data files I may have missed. 
 * Any video tracking files from OptiTrack (.tak, .csv, .avi, etc.). Wherever possible put in the same folder as the .dat file they correspond to OR if they span multiple recordings create a "Experiment Notes.txt" file to make it clear how to match up with neural data.
 
 
@@ -19,6 +19,6 @@ Here is a list of data we DEFINITELY want on the shared drive. Make sure you cop
   
 **Sleep Scoring Data**  
   
-**All Other Relevant Data That May be Missed Here**
+**Any Other Relevant Data That I May Have Missed Here**
 
 
