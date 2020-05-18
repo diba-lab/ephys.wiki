@@ -20,7 +20,7 @@ Prior to running script, you will need
 2) a .params file setting parameters for spikesorting. Here's a sample .params file. [Here's another](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.params) for a 32-channel MINT uLED probe.
 
 ## Removing noise clusters
-If you have a lot of artifacts of noisy clusters in your data, it is recommended that you use 
+* If you have a lot of artifacts of noisy clusters in your data, it is recommended that you use 
 `circus-gui-matlab path/mydata.dat`
 to remove (`Kill Template`) those obvious noise clusters. This will help exporting and clustering data run easier, using less memory. But keep in mind that it may affect your 'mua' estimates down the line. 
 `Save` will save these as a separate "-1" files in the folder with the .hdf5 files.
