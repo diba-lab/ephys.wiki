@@ -2,7 +2,7 @@ All recording sessions need to be backed up and logged in the lab [spreadsheet](
 
 ## 1) Back it up immediately!
 
-After a recording, immediately transfer your data from the hard drive to cloud storage on your personal google drive and then copy it over to the "Diba Lab Data" team drive (accessible from your umich.edu google drive). You can do this by:  
+After a recording, immediately transfer your [data](https://github.com/diba-lab/ephys/wiki/Data-to-Archive-and-Share) from the hard drive to cloud storage on your personal google drive and then copy it over to the "Diba Lab Data" team drive (accessible from your umich.edu google drive). You can do this by:  
 * a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or   
 * b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line.  
   
@@ -17,24 +17,4 @@ Log all pertinent info in the lab [spreadsheet](https://docs.google.com/spreadsh
 After post-processing such as clustering/sleep scoring, upload all the pertinent files to the shared folder. Check out [here](https://github.com/diba-lab/ephys/tree/master/helpers/archiving/rclone) for helpful files to use with rclone for transferring over clustering specific files.
 
 ## <u>Data to archive/share</u>  
-Here is a list of data we DEFINITELY want on the shared drive. Make sure you copy everything over in the proper file/directory [structure](https://github.com/diba-lab/ephys/wiki/File-Structures)!  If your data doesn't match this structure, be sure to note this in the spreadsheet.
-  
-
-**Raw Data**:  
-* .dat files  
-* .xml recording files from open-ephys of Neuralynx  
-* .npy files for any events and timestamps
-* CPU/recording time synchronization info: (e.g. sync_messages.txt and structure.oebin found in the "recording" folders for OpenEphys recordings).  
-* Any video tracking files from OptiTrack (.tak, .csv, etc.).
-
-
-**Processed Data**:  
-* .nrs files for neuroscope  
-* .eeg files if data has been downsampled for sleep scoring or lfp analyses  
-
-**Clustering Data**:  
-* .clu, .fet, .npy, etc. files with cluster info in the appropriate named folder (spyking_circus, klustakwik2, kilosort2, etc.) depending on which spike-sorting program we settle on. Put in the same folder as the .dat file they correspond to.
-  
-**Sleep Scoring Data**  
-  
-**All Other Relevant Data That May be Missed Here**
+[Here](https://github.com/diba-lab/ephys/wiki/Data-to-Archive-and-Share) is a list of data we DEFINITELY want on the shared drive.
