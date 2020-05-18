@@ -7,7 +7,7 @@
     <ul>
       <li><a href="https://github.com/diba-lab/ephys/wiki/rclone-usage">rclone usage</a>
        <ul><li><a href="https://github.com/diba-lab/ephys/wiki/rclone-setup">rclone setup</a></li></ul></li> 
-      <li> <a href="https://github.com/diba-lab/ephys/wiki/File-Structures">Recording File Structures</a>
+      <li> <a href="https://github.com/diba-lab/ephys/wiki/Files-to-Archive">Files to Archive</a>
         <ul>
           <li><a href="https://github.com/diba-lab/ephys/wiki/OpenEphys-Structure">Open Ephys</a></li>
           <li><a href="https://github.com/diba-lab/ephys/wiki/Neuralynx-Structure">Neuralynx</a></li>
