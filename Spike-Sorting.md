@@ -17,7 +17,7 @@ SpyKING Circus has fairly good documentation: https://spyking-circus.readthedocs
 
 Prior to running script, you will need 
 1) a .prb file detailing your probes geometry. [Here's a sample .prb file](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/Buz64Buz32.prb) for a recording with a Buzsaki32 and a Buzsaki64 probe. [Here's another](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.prb) for a 32-channel MINT uLED probe.
-2) a .params file setting parameters for spikesorting. Here's a sample .params file. [Here's another](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.params) for a 32-channel MINT uLED probe.
+2) a .params file setting parameters for spikesorting. Here's [a sample params file from Nat](https://github.com/diba-lab/ephys/tree/master/SpikeSorting/spyking_circus/MINT32sorted.params) for a 32-channel MINT uLED probe. Here's [Kamran's default config.params file](https://github.com/diba-lab/ephys/blob/master/SpikeSorting/spyking_circus/config.params).
 
 ## Removing noise clusters
 * If you have a lot of artifacts of noisy clusters in your data, it is recommended that you use 
