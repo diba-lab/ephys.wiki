@@ -25,7 +25,7 @@ Here is a list of data we DEFINITELY want on the shared drive. Make sure you cop
 * .xml recording files from open-ephys of Neuralynx  
 * .npy files for any events and timestamps
 * CPU/recording time synchronization info: (e.g. sync_messages.txt and structure.oebin found in the "recording" folders for OpenEphys recordings).  
-* Any video tracking files from OptiTrack (.tak, .csv, etc.)
+* Any video tracking files from OptiTrack (.tak, .csv, etc.).
 
 
 **Processed Data**:  
@@ -33,7 +33,7 @@ Here is a list of data we DEFINITELY want on the shared drive. Make sure you cop
 * .eeg files if data has been downsampled for sleep scoring or lfp analyses  
 
 **Clustering Data**:  
-* .clu, etc. files with cluster info depending on which spike-sorting program we settle on!
+* .clu, .fet, .npy, etc. files with cluster info in the appropriate named folder (spyking_circus, klustakwik2, kilosort2, etc.) depending on which spike-sorting program we settle on. Put in the same folder as the .dat file they correspond to.
   
 **Sleep Scoring Data**  
   
