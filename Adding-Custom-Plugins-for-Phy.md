@@ -18,13 +18,12 @@ c.TemplateGUI.plugins= ['MyPlugin1','MyPlugin2','MyPlugin3'] #names of python cl
 ## Below are few examples of plugins 
 * ### Change the number of waveforms and other features
 
-save the code below in the plugins director with some name `foo.py`. 
+save the code below in the plugins director with some name e.g. `ExampleNspikesViews.py`. 
  
 ```python
 """Show how to change the number of displayed spikes in each view."""
 
 from phy import IPlugin
-
 
 class ExampleNspikesViewsPlugin(IPlugin):
     def attach_to_controller(self, controller):
@@ -50,7 +49,7 @@ Then add the name of the class `ExampleNspikesViewsPlugin` to your `~/.phy/phy_c
 
 * ### Customize the feature view
 
-save the code below in the plugins director with some name, e.g. `ExampleNspikesViews.py`. 
+save the code below in the plugins director with some name, e.g. `ExampleCustomFeatureView.py`. 
  
 ```python
 """Show how to customize the subplot grid specifiction in the feature view."""
@@ -87,7 +86,7 @@ Then add the name of the class `ExampleCustomFeatureViewPlugin` to your `~/.phy/
 
 * ### Change colors of clusters in clusterview
 
-save the code below in the plugins directory with some name `ExampleCustomFeatureView.py`. 
+save the code below in the plugins directory with some name `ExampleClusterViewStyling.py`. 
  
 ```python
 """Show how to customize the styling of the cluster view with CSS."""
