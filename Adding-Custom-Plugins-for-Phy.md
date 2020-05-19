@@ -1,9 +1,7 @@
-## Customization
+## Where to put customization code
 
 * The phy user directory is `~/.phy/`, where `~` is your home directory. On Linux, it is typically `/home/username/.phy/`.
 * The phy user config file is `~/.phy/phy_config.py`. It is a Python file. A default file is automatically created if needed. This file is used to add functionality to existing Phy user interface.
-
-## Where to write the code
 
 You can write the code either:
 * In your phy user config file `~/.phy/phy_config.py`
