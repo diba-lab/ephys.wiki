@@ -50,7 +50,7 @@ Then add the name of the class `ExampleNspikesViewsPlugin` to your `~/.phy/phy_c
 
 * ### Customize the feature view
 
-save the code below in the plugins director with some name `foo.py`. 
+save the code below in the plugins director with some name, e.g. `ExampleNspikesViews.py`. 
  
 ```python
 """Show how to customize the subplot grid specifiction in the feature view."""
@@ -87,7 +87,7 @@ Then add the name of the class `ExampleCustomFeatureViewPlugin` to your `~/.phy/
 
 * ### Change colors of clusters in clusterview
 
-save the code below in the plugins directory with some name `foo.py`. 
+save the code below in the plugins directory with some name `ExampleCustomFeatureView.py`. 
  
 ```python
 """Show how to customize the styling of the cluster view with CSS."""
