@@ -1,7 +1,10 @@
 Details of the algorithm with figures: 
-1. `bz_EMGFromLFP.m` calculates the correlation emg by using top and deepest channels of all the shanks.
-2. `PickSWTHChannel.m` selects the channels that represents theta and delta band activity. Below are the details....
-`ClusterStates_DetermineStates`
+## `bz_EMGFromLFP.m`
+calculates the correlation EMG by using the top and deepest channels of all the shanks.
+## `PickSWTHChannel.m`
+selects the channels that represent theta and delta band activity. Below are the details...
+### To get only 'low-EMG' Slow-Waves, you can add below line into `ClusterStates_DetermineStates`.
+
 `%% Re-Do this code (should be same as in ClusterStates_GetParams.m) to see if theta is bimodal`
 `%This switch turns on a "schmidt trigger", or sticky trigger,`
 `%which means that threshold crossings have to reach the`
