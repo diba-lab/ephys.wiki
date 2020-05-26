@@ -4,7 +4,7 @@ All recording sessions need to be backed up and logged in the lab [spreadsheet](
 
 After a recording, immediately transfer your [data](https://github.com/diba-lab/ephys/wiki/Files-to-Archive) from the hard drive to cloud storage on your personal google drive and then copy it over to the "Diba Lab Data" team drive (accessible from your umich.edu google drive). You can do this by:  
 * a) (Not recommended) drag-and-drop directly to BOTH google drives from your local (recording) computer, or   
-* b) (Recommended) dragging and dropping to your personal drive and then copying over to the team drive using rclone via the command line.  
+* b) (Recommended) dragging and dropping to your personal drive and then [copying over to the team drive using rclone](https://github.com/diba-lab/ephys/wiki/rclone-usage) via the command line.  
   
 Option b will probably minimize the number of errors we see while archiving. See the [rclone setup](https://github.com/diba-lab/ephys/wiki/rclone-setup/) and [usage](https://github.com/diba-lab/ephys/wiki/rclone-usage) pages. (DON'T WORRY ABOUT COPYING OVER TO THE TEAM DRIVE UNTIL WE FIGURE OUT HOW TO COPY DATA SAFELY AND EFFICIENTLY. If you have time, however, trying to copy over from your personal drive to the team drive using rclone and giving Nat feedback on what worked would be awesome!)
 
