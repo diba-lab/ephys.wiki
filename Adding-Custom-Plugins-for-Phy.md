@@ -28,12 +28,12 @@ from phy import IPlugin
 class ExampleNspikesViewsPlugin(IPlugin):
     def attach_to_controller(self, controller):
         """Feel free to keep below just the values you need to change."""
-        controller.n_spikes_waveforms = 100
-        controller.batch_size_waveforms = 1000
-        controller.n_spikes_features = 30000
-        controller.n_spikes_features_background = 1
-        controller.n_spikes_amplitudes = 5000
-        controller.n_spikes_correlograms = 100000
+        controller.n_spikes_waveforms = 100 # the number of waveforms displayed in the waveformview 
+        controller.batch_size_waveforms = 1000 # 
+        controller.n_spikes_features = 30000 #number of spikes shown in the featureview 
+        controller.n_spikes_features_background = 1 # number of spikes shown (gray color) from other clusters in featureview (can not be zero)
+        controller.n_spikes_amplitudes = 5000 # number of spikes in the amplitudeview
+        controller.n_spikes_correlograms = 100000 # number of spikes used for calculating the correlograms
 
         # Number of "best" channels kept for displaying the waveforms.
         controller.model.n_closest_channels = 12
