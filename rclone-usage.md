@@ -12,7 +12,7 @@ e.g., I would type the following to transfer my recording from Rat615 on 2/14/20
   
 <b>3) Do an integrity check to make sure all your files copied over correctly:</b>  
 ``>>rclone check (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder `` and make SURE to tag on the ``--fast-list --size-only`` flags if you have really large files to speed things up.   
-If you see no errors, you are good to do. If you do see an error, you can figure out exactly which files don't match by running the same command with the ``-vv`` flag and looking for and ``ERROR`` messages:
+If you see no errors, you are good to do. If you do see an error, you can figure out exactly which files don't match by running the same command with the ``-P`` flag and looking for and ``ERROR`` messages:
   ``>>rclone check (your_drive_name):/path_to_folder (team_drive_name):/path_to_teamdrive_folder -vv``  
 * Note that rclone should do this along the way and alert you if a file doesn't transfer properly, but better safe than sorry!  
 
