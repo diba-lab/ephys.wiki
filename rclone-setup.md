@@ -1,7 +1,7 @@
 We use rclone to enable command-line transfers from your personal google drive to the Diba Lab team drive. Below are instructions synthesized from https://rclone.org/drive/ for setting up rclone for both drives. (Note that there are a couple key differences from what is online below, but be sure to check there in case of updates).
 
 1) type in the following in a bash terminal:
-``>> curl https://rclone.org/install.sh | sudo bash``
+``>> curl https://rclone.org/install.sh | sudo bash`` or go to https://rclone.org/downloads/ for a Windows machine and download/install the appropriate .exe file for your system.
 
 2) (Optional but recommended by the rclone documentation to speed up your transfers) Get your own google client ID through the google services API. I've reproduced all the direction from(https://rclone.org/drive/#making-your-own-client-id here:  
   a) Go to: https://console.developers.google.com/ for your umich account.  
