@@ -19,7 +19,7 @@ We use rclone to enable command-line transfers from your personal google drive t
   d) enter in the client ID and client secret you got in step 2f when prompted, or hit enter to use the defaults if you didn't.  
   e) when you see ``scope>`` enter in 1 to give full access.  
   f) ``root_folder_id>`` Hit Enter  
-  g) ``service_account_file>`` Hit Enter
+  g) ``service_account_file>`` Hit Enter  
   h) type "n" when asked to ``Edit advanced config?``
   i) type "y" when asked to ``Use auto config?`` and follow the prompts in the browser tab that opens to grant access.
   j) type "n" for your own drive and "y" for the team drive if this is your second time through
