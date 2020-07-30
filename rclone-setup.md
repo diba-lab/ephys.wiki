@@ -18,7 +18,7 @@ We use rclone to enable command-line transfers from your personal google drive t
   c) You will see a list of tons of cloud storage services. type in the number for google drive "drive".  
   d) enter in the client ID and client secret you got in step 2f when prompted, or hit enter to use the defaults if you didn't.  
   e) when you see ``scope>`` enter in 1 to give full access.  
-  f) ``root_folder_id>`` Hit Enter
+  f) ``root_folder_id>`` Hit Enter  
   g) ``service_account_file>`` Hit Enter
   h) type "n" when asked to ``Edit advanced config?``
   i) type "y" when asked to ``Use auto config?`` and follow the prompts in the browser tab that opens to grant access.
