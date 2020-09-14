@@ -22,5 +22,5 @@
     <ul>
   </li>
   <li><a href="https://github.com/diba-lab/ephys/wiki/Sleep-Scoring">Sleep Scoring</a> </li>
-  <li><a href="https://drive.google.com/drive/u/1/folders/1qITqGoT6WSZQuQYHYEz3qMCjCwq7VIw0">Administrative</a> </li>      
+  <li><a href="https://drive.google.com/drive/u/1/folders/1qITqGoT6WSZQuQYHYEz3qMCjCwq7VIw0">Administrative Forms</a> </li>      
 </ul>
