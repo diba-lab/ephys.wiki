@@ -2,6 +2,8 @@ Welcome to the Diba lab ephys wiki!
   
 Use the side bar to navigate pages or click below.
  
+<u>Navigation Pane</u>  
+  
 <ul>
   <li><a href="https://github.com/diba-lab/ephys/wiki/Home">Home</a>
   </li>
@@ -23,5 +25,6 @@ Use the side bar to navigate pages or click below.
       <li> <a href="https://github.com/diba-lab/ephys/wiki/Adding-Custom-Plugins-for-Phy">Adding Custom Plugins for Phy</a></li>
     <ul>
   </li>
-  <li><a href="https://github.com/diba-lab/ephys/wiki/Sleep-Scoring">Sleep Scoring</a> </li>      
+  <li><a href="https://github.com/diba-lab/ephys/wiki/Sleep-Scoring">Sleep Scoring</a> </li>
+  <li><a href="https://drive.google.com/drive/u/1/folders/1qITqGoT6WSZQuQYHYEz3qMCjCwq7VIw0">Administrative Forms</a> </li>      
 </ul>
