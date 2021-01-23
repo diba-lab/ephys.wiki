@@ -7,7 +7,6 @@ Details of the algorithm with figures:
 ***
 
 * To get only 'low-EMG' Slow-Waves, you can add the below line into `ClusterStates_DetermineStates`.
-* Add also the other line in the same file for detecting Q-WAKE states
 
 ```matlab
 %% Re-Do this code (should be same as in ClusterStates_GetParams.m) to see if theta is bimodal
@@ -33,17 +32,14 @@ REMtimes = (~NREMtimes & ~highEMG & hightheta);
 WAKEtimes = ~NREMtimes & ~REMtimes;
 QWAKEtimes =  WAKEtimes & ~hightheta; %Used later if QWake scored
 
-%%
-%Start/end offset due to FFT
+...
 
-%Construct IDX STRUCTURE FOR bz_IDXtoINT
-IDX.statenames = {'WAKE','','NREM','','REM'};
-IDX.timestamps = t_clus; %Timestamps pulled from clustering (in ClusterStates_GetMetrics)
-IDX.states = zeros(size(IDX.timestamps));
-IDX.states(NREMtimes) = 3;
-IDX.states(REMtimes) = 5;
-IDX.states(WAKEtimes) = 1;
-
+```
+***
+For detecting Q-Wake states
+* Add also the below line into `ClusterStates_DetermineStates`.
+```matlab
+...
 if ~exist('scoreQW','var'); scoreQW = false; end
 %** added **
 scoreQW=true;
@@ -52,12 +48,7 @@ if scoreQW
     IDX.states(QWAKEtimes) = 2;
     IDX.statenames{2} = 'QWAKE';
 end
-```
-***
-For detecting Q-Wakestates
-
-```matlab
-
+...
 ```
 ***
 
