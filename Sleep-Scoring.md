@@ -32,7 +32,12 @@ REMtimes = (~NREMtimes & ~highEMG & hightheta);
 WAKEtimes = ~NREMtimes & ~REMtimes;
 QWAKEtimes =  WAKEtimes & ~hightheta; %Used later if QWake scored
 ```
+***
+For detecting Q-Wakestates
 
+```matlab
+
+```
 ***
 
 Do we want to use an outside clustering algorithm to determine states in lieu of the thresholding implemented in buzcode/detectors/SleepScoreMaster?
