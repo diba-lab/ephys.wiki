@@ -1,6 +1,14 @@
 Details of the algorithm with figures:
 
-* `bz_EMGFromLFP.m` calculates the correlation EMG by using the top and deepest channels of all the shanks.
+* `bz_EMGFromLFP.m` calculates the correlation EMG by using the top channels of all the shanks.
+To modify the function to have it run on specific channels use `'restrictChannels',EMGChannels` in `SleepScoreMaster`.
+```matlab
+EMGFromLFP = bz_EMGFromLFP(basePath,'overwrite',overwrite,...
+                                     'rejectChannels',rejectChannels,'noPrompts',noPrompts,...
+                                     'saveMat',savebool,'restrictChannels',EMGChannels);
+
+```
+***
 
 * `PickSWTHChannel.m` selects the channels that represent theta and delta band activity. Below are the details...
 
