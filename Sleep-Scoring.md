@@ -1,7 +1,7 @@
 Details of the algorithm with figures:
 
 * `bz_EMGFromLFP.m` calculates the correlation EMG by using the top channels of all the shanks.
-To modify the function to have it run on specific channels use `'restrictChannels',EMGChannels` in `SleepScoreMaster`.
+To modify the function run on specific channels use `'restrictChannels',EMGChannels` in `SleepScoreMaster`.
 ```matlab
 EMGFromLFP = bz_EMGFromLFP(basePath,'overwrite',overwrite,...
                                      'rejectChannels',rejectChannels,'noPrompts',noPrompts,...
