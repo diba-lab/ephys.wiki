@@ -43,7 +43,7 @@ QWAKEtimes =  WAKEtimes & ~hightheta; %Used later if QWake scored
 ...
 
 ```
-You can always change the entire function when you edit scores in `State Editor`. If you open the menu to change the thresholds (Hit `A`) and hit recalculate editor re-runs this function again.
+You can always change the entire function when you edit scores in `State Editor`. If you open the menu to change the thresholds (Hit `A`) and hit `recalculate` editor re-runs this function again.
 ***
 For detecting Q-Wake states
 * Add also the below line into `ClusterStates_DetermineStates`.
