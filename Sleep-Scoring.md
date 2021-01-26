@@ -57,11 +57,12 @@ if scoreQW
     IDX.statenames{2} = 'QWAKE';
 end
 ...
+...
 %% Fill in gaps with 0, by converting to intervals and then back to indices/timestamps
 INT = bz_IDXtoINT(IDX);
 IDX = bz_INTtoIDX(INT,'statenames',{'WAKE','QWAKE','NREM','','REM'});
 %% Minimum Interuptions
-
+...
 ```
 ***
 
