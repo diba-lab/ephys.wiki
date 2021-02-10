@@ -47,4 +47,3 @@ We use rclone to enable command-line transfers from your personal google drive t
 
 5) Once you've done this, head back [here](https://github.com/diba-lab/ephys/wiki/rclone-usage) for instructions on how to copy files over.
   
-``
