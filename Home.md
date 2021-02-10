@@ -2,7 +2,7 @@ Welcome to the Diba lab ephys wiki!
   
 Use the side bar to navigate pages or click below.
 
-Everything here is moved to [MS TEAMS](https://teams.microsoft.com/l/team/19%3a717a2c2fcabb4846b0ffe0b082df07aa%40thread.tacv2/conversations?groupId=9ca5f8f2-6442-4ff1-9b9b-6701463cb987&tenantId=e66e77b4-5724-44d7-8721-06df160450ce)
+Everything here is moved to [MS TEAMS](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::c7312fa0-422c-42bd-a8ad-d25ef25fb00a?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A3%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3A717a2c2fcabb4846b0ffe0b082df07aa%40thread.tacv2%22%7D&tenantId=e66e77b4-5724-44d7-8721-06df160450ce)
  
 <u>Navigation Pane</u>  
   
