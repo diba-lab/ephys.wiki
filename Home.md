@@ -7,7 +7,7 @@ Use the side bar to navigate pages or click below.
 <ul>
   <li><a href="https://github.com/diba-lab/ephys/wiki/Home">Home</a>
   </li>
-  <li><a href="https://github.com/diba-lab/ephys/wiki/Data-Archiving-and-Sharing">Data Archiving and Sharing</a>
+  <li><a href="https://github.com/diba-lab/ephys/wiki/**MOVED** Data-Archiving-and-Sharing">Data Archiving and Sharing</a>
     <ul>
       <li><a href="https://github.com/diba-lab/ephys/wiki/rclone-usage">rclone usage</a>
        <ul><li><a href="https://github.com/diba-lab/ephys/wiki/rclone-setup">rclone setup</a></li></ul></li> 
