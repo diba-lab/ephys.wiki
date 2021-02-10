@@ -1,5 +1,7 @@
-*MOVED to [Teams](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::c7312fa0-422c-42bd-a8ad-d25ef25fb00a?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A24%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3A717a2c2fcabb4846b0ffe0b082df07aa%40thread.tacv2%22%7D&tenantId=e66e77b4-5724-44d7-8721-06df160450ce)*
-``
+**MOVED to [Teams](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::c7312fa0-422c-42bd-a8ad-d25ef25fb00a?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A24%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3A717a2c2fcabb4846b0ffe0b082df07aa%40thread.tacv2%22%7D&tenantId=e66e77b4-5724-44d7-8721-06df160450ce)**
+
+***
+
 We use rclone to enable command-line transfers from your personal google drive to the Diba Lab team drive. Below are instructions synthesized from https://rclone.org/drive/ for setting up rclone for both drives. (Note that there are a couple key differences from what is online below, but be sure to check there in case of updates).
 
 1) type in the following in a bash terminal:
